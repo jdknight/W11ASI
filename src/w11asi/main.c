@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: BSD-2-Clause
 // Copyright jdknight
 
 #ifndef WIN32_LEAN_AND_MEAN
